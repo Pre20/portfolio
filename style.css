@@ -1,0 +1,123 @@
+body{
+    background-color: rgb(51,51,51);
+    color: rgb(251,250,245);
+}
+
+nav {
+    background-color: antiquewhite;
+    padding: 20px;
+    color: rgb(58,58,58);
+    width: 100%;
+}
+.row{
+    align-items: center;
+}
+
+.branding{
+    background-color: antiquewhite;
+}
+
+.navigation{
+    display:flex;
+    gap: 40px;
+    justify-content: flex-end;
+    color: rgb(58,58,58);
+}
+.navigation a{
+    text-decoration: none;
+    color: rgb(58,58,58);
+}
+html{
+   scroll-behavior: smooth;
+}
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: larger;
+}
+
+.hero-image img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+.resume-btn{
+    border-radius: 30px;
+    background-color: rgb(58,58,58);
+    color: antiquewhite;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+    margin: 10px;
+}
+.resume-btn:hover{
+    color:rgb(58,58,58);
+    background-color: antiquewhite;
+}
+#button{
+    margin-bottom:30px;
+}
+.skill-logo{
+    display: flex;
+    padding: 3px;
+    margin: 3px;
+    justify-content: space-around;
+}
+
+.card{
+    padding: 1px;
+    margin: 5px;
+    display: flex;
+    width: 120px;
+    height: 110px;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(58,58,58);
+}
+
+.projects-card{
+    height: 250px;
+    width: 500px;
+    padding: 20px;
+    background-color: rgb(58,58,58);
+    border-radius: 10px;
+}
+
+.hero-visual{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.contact{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin:80px;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    color:rgb(58,58,58);
+    border-radius: 10px;
+    height:40px;
+
+}
+@media (max-width: 768px){
+
+    .navigation{
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px !important;
+    }
+    nav .row{
+        flex-direction: column;
+    }
+
+    .branding,
+    .navigation{
+        width: 100%;
+        text-align: center;
+    }
+}
